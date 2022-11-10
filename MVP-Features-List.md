@@ -1,28 +1,25 @@
-# Welcome to the stack_overflow wiki!
+# Welcome to the twitter_clone wiki!
 
-## MVP LIST (Stack_Overflow)
+## MVP LIST (twitter_clone)
 
-**1. Ask Questions**
-* Users can read questions
-* Users can create a new question
-* Users can edit a question that they wrote
-* Users can delete a question that they wrote
+**1. Post Tweet**
+* Users can read all tweets
+* Users can create a new tweet
+* Users can edit a tweet that they posted
+* Users can delete a tweet that they posted
 
-**2. Answer Questions**
-* Users can answer questions that they didn't ask
-* Users can edit their own answer
-* Users can read all answers
-* Users can delete an answer they posted
-
-**3. UpVote and DownVote**
-* Users can upvote or downvote answers they didn't write
-* Users can see the cumulative vote count on each answer
-
-**4. Comments**
-* Users can create a comment for an answer
+**2. Post Comments**
+* Users can post comments on tweets
+* Users can edit their own comments
 * Users can read all comments
-* Users can delete a comment they made
+* Users can delete a comment they posted
 
-**5. Search for Questions**
-* Users should see a search bar at the top of any page
-* Users should be able to search by question name or body
+**3. Likes**
+* Users can like tweets
+* Users can see the cumulative like on each tweet
+* Users can delete a like they made
+
+**4. Follows**
+* Users can follow another user
+* Users can see who they follow, and who follows them
+* Users can stop following a user they are following
