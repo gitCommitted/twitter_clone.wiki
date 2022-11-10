@@ -1,79 +1,81 @@
-## 1. **Questions**
+## 1. **Tweets**
 > * ### _Create_
-> > * As a user, I can post questions.
+> > * As a user, I can post tweets.
 > * Acceptance Criteria: I should be able to:
 > > * Requires me to be logged in
-> > * I expect to click an 'ask question' button which redirects me to a new question page (modal)
-> > * Save button on the question form redirects me to see my question on the question page
+> > * I expect to click a 'tweet' button which redirects me to a new tweet page (modal)
+> > * Save button on the form redirects me to see my tweet on my home page
 > * ### _Update_
-> > * As a user, I can edit question that I wrote:
+> > * As a user, I can edit a tweet that I posted:
 > * Acceptance Criteria: I should be able to:
 > > * Requires me to be logged in
 > > * Requires me to be a validated owner
-> > * I expect to click an 'edit question' button which redirects me to a edit question page (modal)
-> > * Save button on the question form redirects me to see my question on the question page
+> > * I expect to click an 'edit tweet' button which redirects me to a edit tweet page (modal)
+> > * Save button on the form redirects me to see my tweet on my home page
 > * ### _Read_
-> > * As a user, I can read all posted questions:
+> > * As a user, I can read all posted tweets:
 > * Acceptance Criteria: I should be able to:
-> > * I should be able to read all questions listed on main page and can click on any question to be redirected to that question page
-> > * I should be able to read all questions that I have asked and can click on any question to be redirected to that question page
+> > * I should be able to read all tweets listed on main page 
+> > * I should be able to read all tweets that I have posted in my profile page
 > * ### _Delete_
-> > * As a user, I can delete a question that I wrote:
+> > * As a user, I can delete a tweet that I wrote:
 > * Acceptance Criteria: I should be able to:
 > > * Requires me to be logged in
 > > * Requires me to be a validated owner
-> > * I can click a 'delete' button on the question detail page of a question that I own and be redirected to the main page
-## 2. **Answers**
+> > * I can click a 'delete' button on a tweet that I own and refresh the main page without that tweet
+## 2. **Comments**
 > * ### _Create_
-> > * As a user, I can post answers to question that I didn't write.
+> > * As a user, I can comment on a tweet.
 > * Acceptance Criteria: I should be able to:
 > > * Requires me to be logged in and not the owner of the question
-> > * I expect to click an 'answer question' button which shows me to a new answer form (modal)
-> > * Save button on the answer form redirects me to see my answer on the question page
+> > * I expect to click a 'post comment' button which shows me to a new comment form (modal)
+> > * Save button on the comment form redirects me to see my comment on that tweet on the main page
 > * ### _Update_
-> > * As a user, I can edit answers that I wrote:
+> > * As a user, I can edit comments that I wrote:
 > * Acceptance Criteria: I should be able to:
 > > * Requires me to be logged in
 > > * Requires me to be a validated owner
-> > * I expect to click an 'edit answer' button which redirects me to a edit answer form (modal)
-> > * Save button on the answer form redirects me to see my answer on the question page
+> > * I expect to click an 'edit comment' button which redirects me to a edit comment form (modal)
+> > * Save button on the comment form redirects me to see my comment on the main page
 > * ### _Read_
-> > * As a user, I can read all posted answers to a question:
+> > * As a user, I can read all posted comments for each tweet:
 > * Acceptance Criteria: I should be able to:
-> > * I should be able to read all answers listed on each question page
-> > * I should be able to read all answers that I have written and can click on any answer to be redirected to that question page
-> * ### _Delete_
-> > * As a user, I can delete an answer that I wrote:
-> * Acceptance Criteria: I should be able to:
-> > * Requires me to be logged in
-> > * Requires me to be a validated owner
-> > * I can click a 'delete' button on the question detail page of an answer that I wrote and be redirected to the question page without my answer
-## 3. **Comments**
-> * ### _Create_
-> > * As a user, I can post comments to answers that I didn't write.
-> * Acceptance Criteria: I should be able to:
-> > * Requires me to be logged in and not the owner of the answer
-> > * I expect to click an 'comment' button which shows me to a new comment form (modal)
-> > * Save button on the comment form redirects me to see my comment on the question page
-> * ### _Read_
-> > * As a user, I can read all posted comments to answers:
-> * Acceptance Criteria: I should be able to:
-> > * I should be able to read all comments listed on each question page
+> > * I should be able to read all comments listed on main page under the tweet
 > * ### _Delete_
 > > * As a user, I can delete a comment that I wrote:
 > * Acceptance Criteria: I should be able to:
 > > * Requires me to be logged in
 > > * Requires me to be a validated owner
-> > * I can click a 'delete' button on the question detail page by a comment that I wrote and be redirected to the question page without my comment
-## 4. **Up vote/Down vote**
-> * ### _Create/Update_
-> > * As a user, I can up-vote or down-vote answers I did not write
+> > * I can click a 'delete' button on comment that I wrote it will be removed
+## 3. **Likes**
+> * ### _Create_
+> > * As a user, I can like a tweet.
+> * Acceptance Criteria: I should be able to:
+> > * Requires me to be logged in and not the owner of the answer
+> > * I expect to click an 'like' button which adds my like
+> * ### _Read_
+> > * As a user, I can see the total likes for each tweet:
+> * Acceptance Criteria: I should be able to:
+> > * I should be able to see the total likes for each tweet and if I have liked it or not
+> * ### _Delete_
+> > * As a user, I can delete a like that I made:
 > * Acceptance Criteria: I should be able to:
 > > * Requires me to be logged in
-> > * I should be able to click an up or down arrow next to an answer I didn't write
-> > * I should only be able to up or down vote once per answer
-> > * If I try to vote more than once, I get a pop-up warning
-> * ### _Read_
-> > * As a user I can see the cumulative value of votes on all answers
+> > * Requires me to be a validated owner
+> > * I can click a 'un-like' button on the tweet that I liked and see the total without my like, and the button should become "like"
+## 3. **Follows**
+> * ### _Create_
+> > * As a user, I can follow other users.
 > * Acceptance Criteria: I should be able to:
-> > * I can see the cumulative votes next to all answers
+> > * Requires me to be logged in and not the owner of the answer
+> > * I expect to click an 'follow' button which adds my follow
+> * ### _Read_
+> > * As a user, I can see who follows me and who I follow:
+> * Acceptance Criteria: I should be able to:
+> > * I should be able to see who follows me an who I follow on my profile page
+> * ### _Delete_
+> > * As a user, I can delete a follow that I made:
+> * Acceptance Criteria: I should be able to:
+> > * Requires me to be logged in
+> > * Requires me to be a validated owner
+> > * I can click a 'un-follow' button on the user that I followed and see the button become "follow"
